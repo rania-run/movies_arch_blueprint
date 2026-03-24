@@ -1,0 +1,33 @@
+{
+  "@@locale": "en",
+
+  "coreNetworkErrorTimeout": "Connection timed out. Please check your internet connection.",
+  "@coreNetworkErrorTimeout": {
+    "description": "Shown when a network request times out or no connectivity is available"
+  },
+
+  "coreNetworkErrorUnauthorized": "Invalid or missing API key.",
+  "@coreNetworkErrorUnauthorized": {
+    "description": "Shown on HTTP 401 — bad or missing Bearer token"
+  },
+
+  "coreNetworkErrorNotFound": "The requested content was not found.",
+  "@coreNetworkErrorNotFound": {
+    "description": "Shown on HTTP 404"
+  },
+
+  "coreNetworkErrorServer": "Something went wrong on our end. Please try again later.",
+  "@coreNetworkErrorServer": {
+    "description": "Shown on HTTP 5xx server errors"
+  },
+
+  "coreNetworkErrorCancelled": "Request was cancelled.",
+  "@coreNetworkErrorCancelled": {
+    "description": "Shown when a Dio request is cancelled"
+  },
+
+  "coreNetworkErrorUnknown": "An unexpected error occurred. Please try again.",
+  "@coreNetworkErrorUnknown": {
+    "description": "Catch-all for unrecognised failures"
+  }
+}

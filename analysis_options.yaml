@@ -1,0 +1,54 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  # Stricter type checks for robust code
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+  errors:
+    # Treat missing required parameters as errors rather than warnings
+    missing_required_param: error
+    # Treat missing returns as errors
+    missing_return: error
+    # Allow TODOs to remain as hints (change to warning/error for CI enforcement)
+    todo: ignore
+
+  exclude:
+    # Exclude generated files (e.g., Freezed, JSON Serializable, Pigeon)
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "lib/generated/**"
+
+linter:
+  # The lint rules applied to this project.
+  # A list of all available lints: https://dart.dev/tools/linter-rules
+  rules:
+    # --- Performance ---
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - avoid_unnecessary_containers
+
+    # --- Style & Consistency ---
+    - always_declare_return_types
+    - prefer_single_quotes
+    - sort_child_properties_last
+    - unawaited_futures
+    - always_use_package_imports
+
+    # --- Maintenance & Readability ---
+    - avoid_print # Use debugPrint or a logger instead
+    - prefer_final_locals
+    - use_key_in_widget_constructors
+    - avoid_void_async
+    - require_trailing_commas # Enforces better formatting in long parameter lists
+
+# Configuration for the dart format command
+formatter:
+  page_width: 80
+  # Ensures commas are preserved for better diffs and formatting
+  trailing_commas: preserve
